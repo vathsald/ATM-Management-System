@@ -1,2 +1,11 @@
+# Secrets
 db_connection.py
+.env
+
+# Python generated files
 __pycache__/
+*.pyc
+
+# Editor settings
+.vscode/
+.idea/
